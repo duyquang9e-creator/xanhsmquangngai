@@ -1,0 +1,6 @@
+{
+  "name": "Xanh SM - Đặt Xe Taxi Điện",
+  "description": "Ứng dụng giới thiệu dịch vụ và đặt xe taxi điện Xanh SM trực quan, tích hợp bản đồ theo dõi hành trình trực tiếp và tính giá cước minh bạch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
